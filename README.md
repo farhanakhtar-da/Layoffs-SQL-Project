@@ -1,6 +1,3 @@
-# Layoffs-SQL-Project
-Data Cleaning and Exploratory Data Analysis on Global Layoffs dataset using MySQL.
-
 # Global Layoffs Data Cleaning & Exploratory Data Analysis (MySQL)
 
 ## 📌 Project Overview
